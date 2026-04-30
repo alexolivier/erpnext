@@ -11,13 +11,13 @@ to an external Cerbos PDP. The PDP is configured via site_config:
 """
 
 from erpnext.cerbos_authz.hooks import (
-    cerbos_has_permission,
-    cerbos_permission_query_conditions,
-    DOCTYPE_TO_RESOURCE,
+	DOCTYPE_TO_RESOURCE,
+	cerbos_has_permission,
+	cerbos_permission_query_conditions,
 )
 
 __all__ = [
-    "cerbos_has_permission",
-    "cerbos_permission_query_conditions",
-    "DOCTYPE_TO_RESOURCE",
+	"DOCTYPE_TO_RESOURCE",
+	"cerbos_has_permission",
+	"cerbos_permission_query_conditions",
 ]
